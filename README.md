@@ -1,111 +1,79 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
+  <img width="100%" src="assets/banner.gif" alt="Shaam Purushothaman Jayakumaran — Building intelligent systems. Informing strategic decisions. Data Science, Applied AI, Product and Strategy">
+</picture>
+
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Shaam Purushothaman Jayakumaran — Statistics, AI, and Business Analytics" width="100%" />
+  <a href="https://shaampj.vercel.app/">Portfolio ↗</a> ·
+  <a href="https://www.linkedin.com/in/shaam-purushothaman-jayakumaran/">LinkedIn ↗</a> ·
+  <a href="resume.pdf">Résumé ↗</a>
 </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/shaam-purushothaman-jayakumaran/"><img alt="Connect with me on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/jshaam7?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-0f766e?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="resume.pdf"><img alt="View my resume" src="https://img.shields.io/badge/Resume-View-475569?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
-</p>
+<p>I'm <b>Shaam</b>, a Statistics and Management student at the <b>University of British Columbia</b>. I build AI tools for researchers and public-sector teams. I also study customer behavior to help teams decide which product ideas to test.</p>
 
-> **At a glance** \
-· 🎓 UBC BSc Statistics (May 2028) + Master of Management (Dec 2028) \
-· 🤖 AI Analyst Co-op, Connected Services BC \
-· 🌍 Data Science for Social Good Fellow, UBC Data Science Institute (Summer 2026)
+<p>My experience includes working as an <b>AI Analyst Co-op at Connected Services BC</b> and a <b>Data Science for Social Good Fellow at UBC</b>.</p>
 
-## 🧭 Where I’m headed
+<h2>Selected work</h2><a href="https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator"><img align="left" width="25%" src="assets/synthetic.svg" alt=""></a>
 
-I’m building toward roles at the intersection of consulting, data science, applied AI, and technology, with a longer-term interest in product and strategy leadership.
+<h3><a href="https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator">Synthetic data generation ↗</a></h3>
 
-## 🚀 Selected work
+<p><code>Applied AI</code> <code>Model evaluation</code> <code>Privacy</code></p>
 
-### 🔬 [Currently exploring: System One decision models](https://github.com/jshaam7/system-one-models-research)
-- **Driving question:** When does a typed decision model such as Jev or Laya beat simple baselines for classification and entity matching, and is the added complexity worth it?
-- **Link:** [Research guide](https://github.com/jshaam7/system-one-models-research)
+<p>I built a generator that turned <b>170 public fraud filings into 1,000 synthetic examples</b>. The output preserved class balance and passed all five rule checks. I also found that 11% of eight-word phrases matched the source text, a limitation for teams considering sensitive data.</p>
 
-### 🧪 [Synthetic data generator · BC Government AI repository](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)
-- **Driving question:** How can teams test analysis and models without relying on original records, and how do you judge whether synthetic data is trustworthy?
-- **What I did:** Developed a synthetic text-data generator with plain-language documentation of its method, validation checks, and limitations.
-- **Result:** From a public 170-filing fraud dataset, it generated 1,000 synthetic filings that preserved class balance and passed all 5 rule checks. The write-up also flags limits: document length was not reproduced, and 11% of 8-word phrases came from real text, so results are indicative only.
-- **Link:** [Example and documentation](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)
+<br clear="left">
 
-### 🚲 [Cyclistic bike-share analysis](https://github.com/jshaam7/cyclistic-bike-share-analysis)
-- **Driving question:** How can a bike-share company convert casual riders into annual members?
-- **What I did:** Analyzed 800,000+ trips in R, built a Tableau dashboard, and presented recommendations.
-- **Result:** Casual riders skewed toward weekends and afternoons, while members rode more on weekdays, pointing to leisure-focused conversion campaigns.
-- **Link:** [Repository](https://github.com/jshaam7/cyclistic-bike-share-analysis)
+---
 
-### 🧠 [Deepfake detection CNN](https://github.com/jshaam7/deepfake-detection-cnn-model)
-- **Driving question:** Can a simple model tell real images from altered ones?
-- **What I did:** Built a TensorFlow/Keras CNN baseline with OpenCV preprocessing.
-- **Result:** About 82% test accuracy in the repository’s provided run, as a project evaluation result and not a production claim.
-- **Link:** [Repository](https://github.com/jshaam7/deepfake-detection-cnn-model)
+<a href="https://github.com/jshaam7/nlp-variable-matching"><img align="left" width="25%" src="assets/matching.svg" alt=""></a>
 
-## 💼 Experience
+<h3><a href="https://github.com/jshaam7/nlp-variable-matching">Matching survey variables with NLP ↗</a></h3>
 
-- **AI Analyst Co-op · Connected Services BC:** AI/LLM workflows involving synthetic data, entity resolution, model evaluation, and privacy considerations; communicating model limitations.
-- **Data Science for Social Good Fellow · UBC Data Science Institute:** Survey harmonization and well-being research using NLP-assisted variable matching, sentence-transformer embeddings, reranking, human review, and R-based analysis.
-- **Residence Advisor · UBC:** Community building, leadership, and communicating with diverse audiences.
+<p><code>NLP</code> <code>Embeddings</code> <code>Research</code></p>
 
-## 🛠️ Tech stack
+<p>How do you compare two surveys when they ask similar questions in different ways? I used embeddings and reranking to give researchers a shortlist of possible matches across two US surveys. Researchers make the final call.</p>
 
-Tools and methods I have used across public projects, professional work,
-research, and experimentation. Experience varies by tool.
+<br clear="left">
 
-### 💻 Programming & statistical analysis
-Building analytical workflows and investigating patterns in complex data.
+---
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white" />
-  <img alt="R" src="https://img.shields.io/badge/R-4F46E5?style=flat-square&logo=r&logoColor=white" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4F46E5?style=flat-square" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-4F46E5?style=flat-square" />
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-4F46E5?style=flat-square&logo=gnubash&logoColor=white" />
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-4F46E5?style=flat-square&logo=pandas&logoColor=white" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-4F46E5?style=flat-square&logo=numpy&logoColor=white" />
-  <img alt="tidyverse" src="https://img.shields.io/badge/tidyverse-4F46E5?style=flat-square&logo=tidyverse&logoColor=white" />
-  <img alt="Statistical modelling" src="https://img.shields.io/badge/Statistical_Modelling-4F46E5?style=flat-square" />
-</p>
+<a href="https://github.com/jshaam7/cyclistic-bike-share-analysis"><img align="left" width="25%" src="assets/cyclistic.svg" alt=""></a>
 
-### 🧠 Machine learning & applied AI
-Training, adapting, and evaluating models for practical use cases.
+<h3><a href="https://github.com/jshaam7/cyclistic-bike-share-analysis">Cyclistic · Membership strategy ↗</a></h3>
 
-<p>
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F97316?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-F97316?style=flat-square" />
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-F97316?style=flat-square&logo=pytorch&logoColor=white" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-F97316?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img alt="Keras" src="https://img.shields.io/badge/Keras-F97316?style=flat-square&logo=keras&logoColor=white" />
-  <img alt="Unsloth" src="https://img.shields.io/badge/Unsloth-F97316?style=flat-square" />
-  <img alt="LLM workflows" src="https://img.shields.io/badge/LLM_Workflows-F97316?style=flat-square" />
-  <img alt="LlamaIndex" src="https://img.shields.io/badge/LlamaIndex-F97316?style=flat-square" />
-  <img alt="Fine-tuning" src="https://img.shields.io/badge/LLM_Fine--Tuning-F97316?style=flat-square" />
-  <img alt="Model evaluation" src="https://img.shields.io/badge/Model_Evaluation-F97316?style=flat-square" />
-</p>
+<p><code>R</code> <code>Tableau</code> <code>Customer segmentation</code></p>
 
-### 📊 Business analytics & decision support
-Turning data into dashboards, recommendations, and stakeholder-facing tools.
+<p>I analyzed <b>800,000+ bike-share trips</b> and found that casual riders favored weekends and afternoons. Based on that pattern, I recommended testing membership offers aimed at leisure riders.</p>
 
-<p>
-  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-0F766E?style=flat-square" />
-  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-0F766E?style=flat-square" />
-  <img alt="Excel" src="https://img.shields.io/badge/Excel-0F766E?style=flat-square" />
-  <img alt="Shiny" src="https://img.shields.io/badge/Shiny-0F766E?style=flat-square" />
-  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-0F766E?style=flat-square" />
-</p>
+<br clear="left">
 
-### ⚙️ Infrastructure & development
-Working with version-controlled code and containerized testing environments.
+---
 
-<p>
-  <img alt="Red Hat OpenShift" src="https://img.shields.io/badge/Red_Hat_OpenShift-475569?style=flat-square&logo=redhatopenshift&logoColor=white" />
-  <img alt="OpenShift Notebooks" src="https://img.shields.io/badge/OpenShift_Notebooks-475569?style=flat-square" />
-  <img alt="Tailscale" src="https://img.shields.io/badge/Tailscale-475569?style=flat-square&logo=tailscale&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-475569?style=flat-square&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white" />
-  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-475569?style=flat-square" />
-</p>
+<a href="https://github.com/jshaam7/totem-networking-night"><img align="left" width="25%" src="assets/connections.svg" alt=""></a>
 
-## 🤝 Let’s connect
+<h3><a href="https://github.com/jshaam7/totem-networking-night">Career Connections · UBC Totem Park ↗</a></h3>
 
-I’m always glad to talk about thoughtful data and AI applications. [Connect with me on LinkedIn](https://www.linkedin.com/in/shaam-purushothaman-jayakumaran/).
+<p><code>Product design</code> <code>React</code> <code>TypeScript</code></p>
+
+<p>I built a mobile directory to help students find relevant guests at a networking event. Students can filter profiles on their phones, while organizers keep consent records and private notes out of the public directory.</p>
+
+<br clear="left">
+
+<h2>Research &amp; experiments</h2>
+
+<table>
+<tr><th>Project</th><th>Question</th></tr>
+<tr><td><a href="https://github.com/jshaam7/system-one-models-research">System One models</a></td><td>How would we test whether a more complex model is worth using?</td></tr>
+<tr><td><a href="https://github.com/jshaam7/ocr-engine-comparison">OCR comparison</a></td><td>Which engine best preserves the layout of a scanned mortgage form?</td></tr>
+<tr><td><a href="https://github.com/jshaam7/deepfake-detection-cnn-model">Deepfake detection</a></td><td>How well can a simple CNN distinguish real images from altered ones?</td></tr></table>
+
+<h2>Skills</h2>
+
+<p><b>Data science</b> · Python, R, SQL, statistical analysis, Tableau<br><b>Applied AI</b> · NLP, model evaluation, computer vision, LLM workflows<br><b>Product &amp; strategy</b> · Prototyping, customer segmentation, stakeholder communication</p>
+
+<h2>Beyond the code</h2>
+
+<p>At UBC, I’ve also worked as a Residence Advisor. I’m pursuing a BSc in Statistics and a Master of Management, both expected in 2028.</p>
+
+<a href="https://shaampj.vercel.app/#city"><b>Explore my interactive 3D portfolio →</b>
+<img src="assets/city.webp" width="100%" alt="Driving through the interactive portfolio city"></a>
