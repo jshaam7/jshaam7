@@ -10,7 +10,8 @@
 </p>
 
 **University of British Columbia** · BSc Statistics & Master of Management · 2028<br>
-AI Analyst Co-op at **Connected Services BC** · Data Science for Social Good Fellow at **UBC**
+AI Analyst Co-op at **Connected Services BC** · <br>
+Data Science for Social Good Fellow at **UBC Data Science Institute**
 
 ## Selected work
 
