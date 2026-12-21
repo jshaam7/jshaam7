@@ -1,59 +1,27 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
+  <img width="100%" src="assets/banner.gif" alt="Shaam Purushothaman Jayakumaran — Data Science, Applied AI, Product and Strategy">
+</picture>
+
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Shaam Purushothaman Jayakumaran — Statistics, AI, and Business Analytics" width="100%" />
+  <a href="https://shaampj.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/shaam-purushothaman-jayakumaran/">LinkedIn</a> ·
+  <a href="resume.pdf">Résumé</a>
 </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/shaam-purushothaman-jayakumaran/"><img alt="Connect with me on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/jshaam7?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-0f766e?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="resume.pdf"><img alt="View my resume" src="https://img.shields.io/badge/Resume-View-475569?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
-</p>
+**University of British Columbia** · BSc Statistics & Master of Management · 2028<br>
+AI Analyst Co-op at **Connected Services BC** · Data Science for Social Good Fellow at **UBC**
 
-> **At a glance** \
-· 🎓 UBC BSc Statistics (May 2028) + Master of Management (Dec 2028) \
-· 🤖 AI Analyst Co-op, Connected Services BC \
-· 🌍 Data Science for Social Good Fellow, UBC Data Science Institute (Summer 2026)
+## Selected work
 
-## 🧭 Where I’m headed
+- **[Synthetic data generation](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)** — Generated 1,000 filings and checked for text leakage.
+- **[Survey variable matching](https://github.com/jshaam7/nlp-variable-matching)** — Ranked matches across two US surveys using NLP.
+- **[Cyclistic](https://github.com/jshaam7/cyclistic-bike-share-analysis)** — Analyzed 800K+ rides to guide membership offers for casual riders.
+- **[Career Connections](https://github.com/jshaam7/totem-networking-night)** — Built a mobile guest directory for a UBC networking event.
 
-I’m building toward roles at the intersection of consulting, data science, applied AI, and technology, with a longer-term interest in product and strategy leadership.
-
-## 🚀 Selected work
-
-### 🔬 [Currently exploring: System One decision models](https://github.com/jshaam7/system-one-models-research)
-- **Driving question:** When does a typed decision model such as Jev or Laya beat simple baselines for classification and entity matching, and is the added complexity worth it?
-- **Link:** [Research guide](https://github.com/jshaam7/system-one-models-research)
-
-### 🧪 [Synthetic data generator · BC Government AI repository](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)
-- **Driving question:** How can teams test analysis and models without relying on original records, and how do you judge whether synthetic data is trustworthy?
-- **What I did:** Developed a synthetic text-data generator with plain-language documentation of its method, validation checks, and limitations.
-- **Result:** From a public 170-filing fraud dataset, it generated 1,000 synthetic filings that preserved class balance and passed all 5 rule checks. The write-up also flags limits: document length was not reproduced, and 11% of 8-word phrases came from real text, so results are indicative only.
-- **Link:** [Example and documentation](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)
-
-### 🚲 [Cyclistic bike-share analysis](https://github.com/jshaam7/cyclistic-bike-share-analysis)
-- **Driving question:** How can a bike-share company convert casual riders into annual members?
-- **What I did:** Analyzed 800,000+ trips in R, built a Tableau dashboard, and presented recommendations.
-- **Result:** Casual riders skewed toward weekends and afternoons, while members rode more on weekdays, pointing to leisure-focused conversion campaigns.
-- **Link:** [Repository](https://github.com/jshaam7/cyclistic-bike-share-analysis)
-
-### 🧠 [Deepfake detection CNN](https://github.com/jshaam7/deepfake-detection-cnn-model)
-- **Driving question:** Can a simple model tell real images from altered ones?
-- **What I did:** Built a TensorFlow/Keras CNN baseline with OpenCV preprocessing.
-- **Result:** About 82% test accuracy in the repository’s provided run, as a project evaluation result and not a production claim.
-- **Link:** [Repository](https://github.com/jshaam7/deepfake-detection-cnn-model)
-
-## 💼 Experience
-
-- **AI Analyst Co-op · Connected Services BC:** AI/LLM workflows involving synthetic data, entity resolution, model evaluation, and privacy considerations; communicating model limitations.
-- **Data Science for Social Good Fellow · UBC Data Science Institute:** Survey harmonization and well-being research using NLP-assisted variable matching, sentence-transformer embeddings, reranking, human review, and R-based analysis.
-- **Residence Advisor · UBC:** Community building, leadership, and communicating with diverse audiences.
-
-## 🛠️ Tech stack
-
-Tools and methods I have used across public projects, professional work,
-research, and experimentation. Experience varies by tool.
+## Tech stack
 
 ### 💻 Programming & statistical analysis
-Building analytical workflows and investigating patterns in complex data.
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white" />
@@ -68,7 +36,6 @@ Building analytical workflows and investigating patterns in complex data.
 </p>
 
 ### 🧠 Machine learning & applied AI
-Training, adapting, and evaluating models for practical use cases.
 
 <p>
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F97316?style=flat-square&logo=scikitlearn&logoColor=white" />
@@ -84,7 +51,6 @@ Training, adapting, and evaluating models for practical use cases.
 </p>
 
 ### 📊 Business analytics & decision support
-Turning data into dashboards, recommendations, and stakeholder-facing tools.
 
 <p>
   <img alt="Tableau" src="https://img.shields.io/badge/Tableau-0F766E?style=flat-square" />
@@ -95,7 +61,6 @@ Turning data into dashboards, recommendations, and stakeholder-facing tools.
 </p>
 
 ### ⚙️ Infrastructure & development
-Working with version-controlled code and containerized testing environments.
 
 <p>
   <img alt="Red Hat OpenShift" src="https://img.shields.io/badge/Red_Hat_OpenShift-475569?style=flat-square&logo=redhatopenshift&logoColor=white" />
@@ -105,7 +70,3 @@ Working with version-controlled code and containerized testing environments.
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white" />
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-475569?style=flat-square" />
 </p>
-
-## 🤝 Let’s connect
-
-I’m always glad to talk about thoughtful data and AI applications. [Connect with me on LinkedIn](https://www.linkedin.com/in/shaam-purushothaman-jayakumaran/).
