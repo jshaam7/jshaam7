@@ -9,11 +9,20 @@
   <a href="resume.pdf">Résumé</a>
 </p>
 
-<p>
-  <img src="assets/ubc-mark.svg" width="36" height="36" align="middle" alt=""> &nbsp;<strong>BSc Statistics &amp; Master of Management</strong> · University of British Columbia · 2028<br>
-  <img src="assets/bc-mark.svg" width="36" height="36" align="middle" alt=""> &nbsp;<strong>AI Analyst Co-op</strong> · Ministry of Citizens' Services and Technology<br>
-  <img src="assets/ubc-dsi-mark.svg" width="36" height="36" align="middle" alt=""> &nbsp;<strong>Data Science for Social Good Fellow</strong> · UBC Data Science Institute
-</p>
+<table>
+  <tr>
+    <td width="88" align="center"><img src="assets/ubc-mark.svg" width="88" height="36" align="middle" alt="UBC"></td>
+    <td><strong>BSc Statistics &amp; Master of Management</strong> · University of British Columbia · 2028</td>
+  </tr>
+  <tr>
+    <td width="88" align="center"><img src="assets/bc-mark.svg" width="88" height="36" align="middle" alt="BC Public Service"></td>
+    <td><strong>AI Analyst Co-op</strong> · Ministry of Citizens' Services and Technology</td>
+  </tr>
+  <tr>
+    <td width="88" align="center"><img src="assets/ubc-dsi-mark.svg" width="88" height="36" align="middle" alt="UBC Data Science Institute"></td>
+    <td><strong>Data Science for Social Good Fellow</strong> · UBC Data Science Institute</td>
+  </tr>
+</table>
 
 ## Selected work
 
