@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <img src="assets/ubc.png" width="36" height="36" align="center" alt="UBC"> &nbsp; BSc Statistics &amp; Master of Management 2028<br>
+  <img src="assets/ubc.png" width="36" align="center" alt="UBC"> &nbsp; BSc Statistics &amp; <img src="assets/sauder.png" width="32" align="center" alt="UBC Sauder"> Master of Management 2028<br>
   <img src="assets/bc.png" width="36" height="36" align="center" alt="BC Public Service"> &nbsp; AI Analyst Co-op at Ministry of Citizens' Services and Technology<br>
   <img src="assets/ubc-dsi.png" width="36" height="36" align="center" alt=""> &nbsp; Data Science for Social Good Fellow at UBC Data Science Institute
 </p>
