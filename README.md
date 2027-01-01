@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
-  <img width="100%" src="assets/banner.gif" alt="Shaam Purushothaman Jayakumaran — Data Science, Applied AI, Product and Strategy">
+  <img width="100%" src="assets/banner.gif" alt="Shaam Purushothaman Jayakumaran · Data Science, Applied AI, Product and Strategy">
 </picture>
 
 <p align="center">
@@ -9,18 +9,18 @@
   <a href="resume.pdf">Résumé</a>
 </p>
 
-<p>
-  <img src="assets/ubc.png" width="36" align="center" alt="UBC"> &nbsp; BSc Statistics &amp; <img src="assets/sauder.png" width="32" align="center" alt="UBC Sauder"> Master of Management 2028<br>
-  <img src="assets/bc.png" width="36" height="36" align="center" alt="BC Public Service"> &nbsp; AI Analyst Co-op at Ministry of Citizens' Services and Technology<br>
-  <img src="assets/ubc-dsi.png" width="36" height="36" align="center" alt=""> &nbsp; Data Science for Social Good Fellow at UBC Data Science Institute
-</p>
+<p><picture><source media="(max-width: 650px)" srcset="assets/ubc-mark-mobile.svg"><img src="assets/ubc-mark.svg" width="88" align="left" alt="UBC"></picture> <strong>BSc Statistics &amp; Master of Management</strong> · University of British Columbia · 2028<br clear="left"></p>
+
+<p><picture><source media="(max-width: 650px)" srcset="assets/bc-mark-mobile.svg"><img src="assets/bc-mark.svg" width="88" align="left" alt="BC Public Service"></picture> <strong>AI Analyst Co-op</strong> · Ministry of Citizens' Services and Technology<br clear="left"></p>
+
+<p><picture><source media="(max-width: 650px)" srcset="assets/ubc-dsi-mark-mobile.svg"><img src="assets/ubc-dsi-mark.svg" width="88" align="left" alt="UBC Data Science Institute"></picture> <strong>Data Science for Social Good Fellow</strong> · UBC Data Science Institute<br clear="left"></p>
 
 ## Selected work
 
-- **[Synthetic data generation](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)** — Generated 1,000 filings and checked for text leakage.
-- **[Survey variable matching](https://github.com/jshaam7/nlp-variable-matching)** — Ranked matches across two US surveys using NLP.
-- **[Cyclistic](https://github.com/jshaam7/cyclistic-bike-share-analysis)** — Analyzed 800K+ rides to guide membership offers for casual riders.
-- **[Career Connections](https://github.com/jshaam7/totem-networking-night)** — Built a mobile guest directory for a UBC networking event.
+- **[Synthetic data generation](https://github.com/bcgov/citz-imb-ai/tree/main/examples/synthetic-data-generator)** · Generated 1,000 filings and checked for text leakage.
+- **[Survey variable matching](https://github.com/jshaam7/nlp-variable-matching)** · Ranked matches across two US surveys using NLP.
+- **[Cyclistic](https://github.com/jshaam7/cyclistic-bike-share-analysis)** · Analyzed 800K+ rides to guide membership offers for casual riders.
+- **[Career Connections](https://github.com/jshaam7/totem-networking-night)** · Built a mobile guest directory for a UBC networking event.
 
 ## Tech stack
 
